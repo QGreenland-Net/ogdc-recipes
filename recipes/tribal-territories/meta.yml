@@ -25,3 +25,5 @@ input:
   params:
     - type: "url"
       value: "https://test.arcticdata.io/metacat/d1/mn/v2/object/urn%3Auuid%3A9efdf714-cf94-444c-9d89-d48db0ac94a3"
+output:
+  type: "pvc"
