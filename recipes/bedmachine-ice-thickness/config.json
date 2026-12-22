@@ -29,5 +29,13 @@
             ]
         }
     ],
-    "enable_geotiff_tiling": true
+    "enable_geotiff_tiling": true,
+    "enable_stager": false,
+    "enable_raster": false,
+    "enable_web_tiles": false,
+    "enable_3dtiles": false,
+    "enable_h3": false,
+    "enable_raster_parents": false,
+    "enable_web_tiles_parents": false,
+    "generate_wmtsCapabilities": false
 }
