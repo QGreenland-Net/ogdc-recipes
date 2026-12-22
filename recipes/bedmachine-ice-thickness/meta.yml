@@ -1,0 +1,33 @@
+# OGDC Visualization Workflow Recipe Configuration
+#
+# This recipe tiles the BedMachine ice thickness GeoTIFF into web tiles (PNG)
+# and per-tile GeoTIFFs using pdgworkflow's GeoTIFF tiling mode
+# (enable_geotiff_tiling). Staging, rasterization and 3D tiles are skipped.
+#
+# Documentation:
+# - Viz workflow overview: https://github.com/PermafrostDiscoveryGateway/viz-workflow
+# - ConfigManager docs: https://github.com/PermafrostDiscoveryGateway/viz-workflow/blob/develop/pdgworkflow/ConfigManager.py
+#
+# Configuration Notes:
+# - The input PVC is mounted read-only at /mnt/data/<claim_name>/, so
+#   config.json's dir_input points at /mnt/data/<claim_name>/BedMachine.
+#   If claim_name changes, update dir_input to match.
+# - Parallel is disabled: there is a single input GeoTIFF, and GeoTIFF tiling
+#   runs as one WorkflowManager step.
+
+name: "BedMachine Ice Thickness Visualization Workflow"
+
+workflow:
+  type: "visualization"
+  config_file: "config.json"
+  parallel:
+    enabled: true
+input:
+  params:
+    # /var/data/curation/BedMachine on the ADC curation share.
+    - type: "pvc_mount"
+      claim_name: "cephfs-ogdc-adc-curation-pvc"
+      path: "BedMachine"
+      glob: "*.tif"
+output:
+  type: "pvc"

@@ -1,0 +1,33 @@
+{
+    "version": "0",
+    "dir_input": "input",
+    "dir_geotiff": "output/geotiff",
+    "dir_web_tiles": "output/web_tiles",
+    "filename_config": "config.json",
+    "ext_input": ".tif",
+    "tms_id": "WGS1984Quad",
+    "tile_path_structure": ["style", "tms", "z", "x", "y"],
+    "z_range": [0, 11],
+    "tile_size": [256, 256],
+    "overwrite": true,
+    "statistics": [
+        {
+            "name": "ice-thickness",
+            "val_range": [0.001, 3500],
+            "nodata_val": 0,
+            "nodata_color": "#ffffff00",
+            "palette": [
+                "#041530",
+                "#0d325a",
+                "#1a5684",
+                "#2f7ead",
+                "#51a5d1",
+                "#80c6e6",
+                "#b3e0f2",
+                "#e0f3fa",
+                "#ffffff"
+            ]
+        }
+    ],
+    "enable_geotiff_tiling": true
+}
