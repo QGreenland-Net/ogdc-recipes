@@ -7,7 +7,7 @@
     "ext_input": ".tif",
     "tms_id": "WGS1984Quad",
     "tile_path_structure": ["style", "tms", "z", "x", "y"],
-    "z_range": [0, 11],
+    "z_range": [0, 5],
     "tile_size": [256, 256],
     "overwrite": true,
     "statistics": [
