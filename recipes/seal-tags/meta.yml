@@ -12,4 +12,7 @@ input:
       dataset_identifier:  "resource_map_urn:uuid:cfe3fbb2-0585-40b5-8243-8fa47fcfeb9b"
       filename: "ct71_ODV.csv"
 output:
-  type: "temporary"
+  type: "dataone"
+  mode: "new"
+  title: "Water measurements from seal tags, Greenland, EPSG:3413"
+  abstract: "Geopackages ct17_ODT.csv reprojected to EPSG:3413 by ogdc-runner."
