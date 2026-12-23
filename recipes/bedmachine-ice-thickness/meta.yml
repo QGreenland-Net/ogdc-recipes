@@ -26,7 +26,7 @@ input:
   params:
     # /var/data/curation/BedMachine on the ADC curation share.
     - type: "pvc_mount"
-      claim_name: "cephfs-ogdc-adc-curation-pvc"
+      claim_name: "cephfs-ogdc-adc-tiles-pvc"
       path: "BedMachine"
       glob: "*.tif"
 output:
