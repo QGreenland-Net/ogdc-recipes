@@ -14,5 +14,5 @@ input:
 output:
   type: "dataone"
   mode: "new"
-  title: "Water measurements from seal tags, Greenland, EPSG:3413"
-  abstract: "Geopackages ct17_ODT.csv reprojected to EPSG:3413 by ogdc-runner."
+  title: "TEST: Water measurements from seal tags, Greenland, EPSG:3413"
+  abstract: "Test of ogdc-runner publishing to dataone. Geopackages ct17_ODT.csv reprojected to EPSG:3413 by ogdc-runner."
